@@ -1,0 +1,9 @@
+# Images, patient records and exports are never committed
+*.bmp
+*.jpg
+*.png
+*.xls
+*.xlsx
+*.asv
+*.mat
+Thumbs.db
