@@ -1,4 +1,4 @@
-# Images, patient records and exports are never committed
+# Patient records, exports and other images are never committed
 *.bmp
 *.jpg
 *.png
@@ -7,3 +7,7 @@
 *.asv
 *.mat
 Thumbs.db
+
+# ...except the example microscope images
+!urine sediment images/
+!urine sediment images/*.bmp

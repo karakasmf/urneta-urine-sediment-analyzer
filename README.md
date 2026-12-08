@@ -9,7 +9,9 @@ Turkish Ministry of Science, Industry and Technology.
 threshold/size heuristics tuned on a small set of images from one microscope and camera. They have
 not been validated and must not be used for diagnosis.
 
-This repository contains code only. No images, patient records or results are included.
+The folder `urine sediment images/` holds 124 example microscope images (1280 × 960, 8-bit
+greyscale BMP) from the original development set. They carry no patient identifiers. No patient
+records or results are included.
 
 ## What it does
 
@@ -39,6 +41,7 @@ live camera preview and save a snapshot as BMP.
 | `urnetav6x.fig` | GUIDE window layout |
 | `gui_clock.m` | live date/time display in the window |
 | `xlsAutoFitCol.m` | auto-fits the Excel columns after saving (third-party, see [notices](THIRD_PARTY_NOTICES.md)) |
+| `urine sediment images/` | example images; open this folder with the "open folder" button to try the counters |
 
 ## Requirements
 
